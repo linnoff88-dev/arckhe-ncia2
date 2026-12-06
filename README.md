@@ -20,8 +20,8 @@ seções em 10 módulos), com os requisitos novos da skill aplicados:
 | | 1ª versão (`arckhencia`) | Esta (`arckhencia2`) |
 |---|---|---|
 | Mapa de módulos na margem | — | `.rail-modules` em cada aula |
-| Wordmark | `https://linnoff88-dev.github.io/arckhe-ncia2` | `https://linnoff88-dev.github.io/arckhe-ncia2` + `target=_blank` |
+| Wordmark | `https://linnoff88-dev.github.io/arckhe-ncia2/ | `https://linnoff88-dev.github.io/arckhe-ncia2/ + `target=_blank` |
 | Assets | learn.css/js anteriores | versão atual da skill |
 
 Conteúdo derivado do canal de Telegram ARCKHÉ AI.NCIA, reescrito como leitura — não expõe
-nomes de membros. Parte do ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ncia2)**.
+nomes de membros. Parte do ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ncia2/)**.
