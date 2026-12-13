@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHÉ AI).
        =================================================================== -->
 <script>
   (function () {
@@ -19,7 +21,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -74,10 +76,10 @@
     }
   })();
   </script>
-<meta content="inema-ncia" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="arckhe-ncia" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
 {
-  "course": "inema-ncia",
+  "course": "arckhe-ncia",
   "tracks": [
     {
       "n": "1",
@@ -178,49 +180,49 @@
   ]
 }
   </script>
-<title>Module 2-1 — Perception &amp; value | INEMA.NCIA</title>
+<title>Module 2-1 — Perception &amp; value | ARCKHÉ AI.NCIA</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <link href="../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/inemancia2/t2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/inemancia2/en/t2-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/inemancia2/es/t2-1.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../t2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="t2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/t2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ncia2/t2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/en/t2-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/es/t2-1.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../t2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="t2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/t2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#reading">Skip to content</a>
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="https://inema.club" rel="noopener" target="_blank">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:2-1"><span data-inema-meter-frac=""><strong>0</strong> of 3</span></span> read</span>
+<a class="wordmark" href="https://arckhe" rel="noopener" target="_blank">ARCKHÉ AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:2-1"><span data-arckhe-meter-frac=""><strong>0</strong> of 3</span></span> read</span>
 <div aria-label="Reading theme" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Role</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Dark</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Role</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Dark</button>
 </div>
 <div aria-label="Reading source" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
 </div>
 <div aria-label="Text size" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Line width" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Narrow</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medium</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Broad</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Narrow</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medium</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Broad</button>
 </div>
 </div>
 </div>
 </div>
 <header class="masthead">
 <nav aria-label="Where you are" class="wayfind">
-<span><a href="index.html" style="text-decoration:none">INEMA.NCIA</a></span><span class="sep">·</span>
+<span><a href="index.html" style="text-decoration:none">ARCKHÉ AI.NCIA</a></span><span class="sep">·</span>
 <span><a href="t2.html" style="text-decoration:none">Learning path <b>2</b></a></span><span class="sep">·</span>
 <span>Module <b>2-1</b></span><span class="sep">·</span>
-<span data-inema-section-counter="">Section 1 of 3</span><span class="sep">·</span>
-<button data-inema-journey-open="" type="button">My journey <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span></button>
+<span data-arckhe-section-counter="">Section 1 of 3</span><span class="sep">·</span>
+<button data-arckhe-journey-open="" type="button">My journey <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span></button>
 </nav>
 <nav aria-label="Course tracks" class="course-nav" data-course-nav="">
 <a class="cn-home" href="index.html">Start</a>
@@ -235,12 +237,12 @@
 </header>
 <main class="spread"><div class="leaf">
 <article class="reading" id="reading">
-<p class="kicker">Module 2-1 · Track 2 · INEMA.NCIA</p>
+<p class="kicker">Module 2-1 · Track 2 · ARCKHÉ AI.NCIA</p>
 <h1 class="module">Perception &amp; Value</h1>
 <p class="deck">Perception as interpretation, not fact: how you see yourself, how value is created in the eyes of others, and the templates we inherit.</p>
 <p class="read-meta"><span class="here">Reading now</span><span>3 sections</span><span><a href="t2.html" style="color:inherit">← learning path index</a></span></p>
 <section aria-label="What this module covers" class="aims"><h2>What this module covers</h2><ul><li>How self-perception misleads</li><li>Perception and the value it creates</li><li>Archetypes: the molds of behavior</li></ul></section>
-<nav aria-label="Module summary" class="toc" data-inema-toc="">
+<nav aria-label="Module summary" class="toc" data-arckhe-toc="">
 <p class="toc-head">Module summary</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span><a href="#topico-1"><span class="t">How self-perception misleads</span></a></li>
@@ -248,18 +250,18 @@
 <li><span class="n">3</span><a href="#topico-3"><span class="t">Archetypes: the molds of behavior</span></a><span class="leader"></span></li>
 </ol>
 </nav>
-<section data-inema-module="2-1" data-inema-topic="modulo-2-1#topico-1" data-inema-track="2" id="topico-1">
+<section data-arckhe-module="2-1" data-arckhe-topic="modulo-2-1#topico-1" data-arckhe-track="2" id="topico-1">
 <div class="section-mark">
 <span class="where">Section 1 of 3</span><span>·</span><span>Self-perception</span>
 </div>
 <h2 class="head"><span class="num">1.</span>How self-perception misleads</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m2-t1-p1">The image you have of your own competence
+<p class="lede dropcap" data-arckhe-block="m2-t1-p1">The image you have of your own competence
               rarely matches your actual competence. People who know little tend to think they're very good; those who know
               a lot tend to doubt themselves. This mismatch between who we are and what we <em>we think</em> who we are
               is studied in psychology, education, and people management — and there are some models that
               explain it.<span class="sidenote-ref">1</span></p>
-<p data-inema-block="m2-t1-p2">The best-known is the <strong>Dunning-Kruger effect</strong>: people with
+<p data-arckhe-block="m2-t1-p2">The best-known is the <strong>Dunning-Kruger effect</strong>: people with
               little knowledge in a field tend to overestimate their abilities, while those who are more competent
               underestimate their own level. The less someone knows, the more confident they may become in a mistaken
               perception of mastery — and it is experience that brings awareness of limitations and
@@ -267,7 +269,7 @@
               a few basic concepts; an experienced programmer, even with advanced techniques mastered, feels there's
               still a lot to learn.</p>
 <h3 class="sub">The flip side: when competence feels like fraud</h3>
-<p data-inema-block="m2-t1-p3">A <strong>impostor syndrome</strong> is the opposite phenomenon. Highly
+<p data-arckhe-block="m2-t1-p3">A <strong>impostor syndrome</strong> is the opposite phenomenon. Highly
               qualified people feel they aren’t good enough, or that their success is due to luck rather than
               competence. They underestimate their own abilities and live in fear of being “exposed.”
               A leader with years of experience may believe they can’t lead the team, attributing
@@ -289,7 +291,7 @@
 </details>
 </div>
 <div class="prose">
-<p data-inema-block="m2-t1-p4">The piece that ties all this together is the <strong>metacognition</strong>: assessing
+<p data-arckhe-block="m2-t1-p4">The piece that ties all this together is the <strong>metacognition</strong>: assessing
               your own knowledge and abilities. People with strong metacognition see their own
               capabilities and limits realistically; those with weak metacognition tend to overestimate what they understand. A student
               with good metacognition recognizes when they don't know something and seeks help; without it, they believe they know
@@ -314,26 +316,26 @@
 </div>
 </details>
 </section>
-<section data-inema-module="2-1" data-inema-topic="modulo-2-1#topico-2" data-inema-track="2" id="topico-2">
+<section data-arckhe-module="2-1" data-arckhe-topic="modulo-2-1#topico-2" data-arckhe-track="2" id="topico-2">
 <div class="section-mark">
 <span class="where">Section 2 of 3</span><span>·</span><span>Value</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Perception and the value it creates</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-t2-p1">Identical activities can be perceived in opposite ways
+<p class="lede" data-arckhe-block="m2-t2-p1">Identical activities can be perceived in opposite ways
               —and perception, not the facts, is what usually determines the experience. Someone standing still and looking out the
               window seems “antisocial”; put a cigarette in the same person's hand and they become a
               “thoughtful philosopher.” Nothing in the scene changed, only the <em>framing</em>. Reframing means
               turning a problem into an opportunity: unemployment becomes a “sabbatical year” without a
               single fact changing.</p>
-<p data-inema-block="m2-t2-p2">The feeling of <strong>choice and control</strong> matters more than
+<p data-arckhe-block="m2-t2-p2">The feeling of <strong>choice and control</strong> matters more than
               objective reality. Retirees tend to be happier than unemployed young people, even with
               free time and little money—because they believe they have <em>chosen</em> that situation,
               while young people feel it was imposed on them. The experiment with the dogs in the box says the same thing:
               two dogs receive shocks, but the one with a button to stop them doesn’t become depressed. What
               changes isn’t the pain, but the <em>control</em> about her.<span class="sidenote-ref">3</span></p>
 <h3 class="sub">Perceived value matters as much as real value</h3>
-<p data-inema-block="m2-t2-p3">The same R$ 20 thousand in taxes causes frustration; donated to a hospital, it becomes
+<p data-arckhe-block="m2-t2-p3">The same R$ 20 thousand in taxes causes frustration; donated to a hospital, it becomes
               philanthropy — and the number is identical. Economist Von Mises rejected the distinction between “real” value (what is produced) and “perceived” value (what marketing creates): in a restaurant,
               value lies as much in the food as in the clean surroundings. Perception even “leaks” into the body:
               a car seems to drive better after being washed, and brand-name painkillers relieve more pain than
@@ -379,19 +381,19 @@
 </details>
 </div>
 </section>
-<section data-inema-module="2-1" data-inema-topic="modulo-2-1#topico-3" data-inema-track="2" id="topico-3">
+<section data-arckhe-module="2-1" data-arckhe-topic="modulo-2-1#topico-3" data-arckhe-track="2" id="topico-3">
 <div class="section-mark">
 <span class="where">Section 3 of 3</span><span>·</span><span>Archetypes</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Archetypes: the molds of behavior</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-t3-p1">Archetypes are universal patterns of behavior,
+<p class="lede" data-arckhe-block="m2-t3-p1">Archetypes are universal patterns of behavior,
               symbols, or images that, according to Carl Gustav Jung, reside in the <em>collective unconscious</em>. They
               represent traits, emotions, and experiences shared by all humanity—
               regardless of culture, era, or place—and appear in myths, dreams, religion, stories,
               and even brands. They’re patterns that help structure narratives and influence how we perceive the world
               and ourselves.<span class="sidenote-ref">5</span></p>
-<p data-inema-block="m2-t3-p2">Jung identified several, and a few became famous. <strong>The Hero</strong>
+<p data-arckhe-block="m2-t3-p2">Jung identified several, and a few became famous. <strong>The Hero</strong>
               embodies courage and overcoming adversity (Hercules, Superman). <strong>The Shadow</strong> is the repressed side,
               where hidden fears and impulses live (Darth Vader, the villains). <strong>The Sage</strong>
               guides as a mentor (Yoda, Gandalf). <strong>The Innocent</strong> brings purity and optimism (Alice).
@@ -399,7 +401,7 @@
               control and stability; <strong>the Lover</strong>, passion and connection (Romeo and Juliet); and <strong>the
               Jester</strong> uses humor to challenge norms (the Joker).</p>
 <h3 class="sub">From myth to brand</h3>
-<p data-inema-block="m2-t3-p3">In marketing, archetypes create an emotional connection between a brand
+<p data-arckhe-block="m2-t3-p3">In marketing, archetypes create an emotional connection between a brand
               and its consumers. Nike relies on the Hero (overcoming obstacles, strength); Coca-Cola, on the Innocent (happiness,
               nostalgia); Jeep, on the Explorer (adventure, freedom); Dior and Chanel, on the Lover (passion, beauty).
               In every case, the mechanism is the same: the archetype refers to a universal aspect of the human
@@ -422,11 +424,11 @@
 </details>
 </section>
 <section aria-label="My journey" class="journey">
-<div class="journey-top"><h2><span class="ico">❧</span> My journey</h2><button class="journey-cta" data-inema-journey-open="" type="button">Open the notebook →</button></div>
+<div class="journey-top"><h2><span class="ico">❧</span> My journey</h2><button class="journey-cta" data-arckhe-journey-open="" type="button">Open the notebook →</button></div>
 <div class="journey-body">
-<div class="jstat"><div class="k">In this module</div><div class="v" data-inema-meter="modulo:2-1"><span data-inema-meter-frac=""><strong>0</strong> of 3</span> <span class="nm">sections read</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">In Track 2</div><div class="v" data-inema-meter="trilha:2"><span data-inema-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">topics</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">In the course</div><div class="v" data-inema-meter="curso"><span data-inema-meter-frac=""><strong>0</strong> of 27</span> <span class="nm">covered</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">In this module</div><div class="v" data-arckhe-meter="modulo:2-1"><span data-arckhe-meter-frac=""><strong>0</strong> of 3</span> <span class="nm">sections read</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">In Track 2</div><div class="v" data-arckhe-meter="trilha:2"><span data-arckhe-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">topics</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">In the course</div><div class="v" data-arckhe-meter="curso"><span data-arckhe-meter-frac=""><strong>0</strong> of 27</span> <span class="nm">covered</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
 </div>
 </section>
 <div class="nextup"><div class="txt"><div class="k">Continue</div><div class="t">Module 2-2 — How we learn</div></div><a class="go" href="t2-2.html">Next →</a></div>
@@ -440,7 +442,7 @@
 </ol>
 <a class="rail-modules__index" href="t2.html">Learning path index →</a>
 </nav>
-<aside data-inema-rail="modulo-2-1#topico-1"></aside>
+<aside data-arckhe-rail="modulo-2-1#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Dunning-Kruger effect.</b> The tendency of people who know little to overestimate their competence — and of those who know a lot to underestimate it. Beginners' confidence is genuine: they don't see what's missing.
@@ -451,7 +453,7 @@
 they don't know—and that's what corrects both overconfidence and lack of confidence.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-2-1#topico-2"></aside>
+<aside data-arckhe-rail="modulo-2-1#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Reframing.</b> Change the frame around a situation without changing the facts. The same gesture becomes
@@ -463,7 +465,7 @@ they don't know—and that's what corrects both overconfidence and lack of confi
           stop the shock doesn't become depressed. The feeling of choice matters more than reality.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-2-1#topico-3"></aside>
+<aside data-arckhe-rail="modulo-2-1#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Collective unconscious.</b> Jung's concept: a psychic layer shared by all humanity, where
@@ -477,10 +479,10 @@ they don't know—and that's what corrects both overconfidence and lack of confi
 <!-- ---- SECAO 4 ---- -->
 </aside>
 </div></main>
-<footer class="colophon"><span>INEMA.CLUB · Student Workbook</span><span class="pg">Module 2-1</span><span>Set in Spectral &amp; Source Serif 4</span></footer>
+<footer class="colophon"><span>ARCKHÉ AI · Student Workbook</span><span class="pg">Module 2-1</span><span>Set in Spectral &amp; Source Serif 4</span></footer>
 <script src="../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === "function") { window.INEMA.init(); }
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === "function") { window.ARCKHÉ AI.init(); }
   </script>
 </body>
 </html>

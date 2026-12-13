@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHÉ AI).
        =================================================================== -->
 <script>
   (function () {
@@ -19,7 +21,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -74,10 +76,10 @@
     }
   })();
   </script>
-<meta content="inema-ncia" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="arckhe-ncia" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
 {
-  "course": "inema-ncia",
+  "course": "arckhe-ncia",
   "tracks": [
     {
       "n": "1",
@@ -178,49 +180,49 @@
   ]
 }
   </script>
-<title>Modulo 3-2 — Rotinas que sustentam | INEMA.NCIA</title>
+<title>Modulo 3-2 — Rotinas que sustentam | ARCKHÉ AI.NCIA</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <link href="./assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/inemancia2/t3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/inemancia2/en/t3-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/inemancia2/es/t3-2.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="t3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/t3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/t3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ncia2/t3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/en/t3-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/es/t3-2.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="t3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/t3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/t3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="https://inema.club" rel="noopener" target="_blank">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:3-2"><span data-inema-meter-frac=""><strong>0</strong> de 3</span></span> lidas</span>
+<a class="wordmark" href="https://arckhe" rel="noopener" target="_blank">ARCKHÉ AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:3-2"><span data-arckhe-meter-frac=""><strong>0</strong> de 3</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
 </div>
 <header class="masthead">
 <nav aria-label="Onde voce esta" class="wayfind">
-<span><a href="index.html" style="text-decoration:none">INEMA.NCIA</a></span><span class="sep">·</span>
+<span><a href="index.html" style="text-decoration:none">ARCKHÉ AI.NCIA</a></span><span class="sep">·</span>
 <span><a href="t3.html" style="text-decoration:none">Trilha <b>3</b></a></span><span class="sep">·</span>
 <span>Modulo <b>3-2</b></span><span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 3</span><span class="sep">·</span>
-<button data-inema-journey-open="" type="button">Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span></button>
+<span data-arckhe-section-counter="">Secao 1 de 3</span><span class="sep">·</span>
+<button data-arckhe-journey-open="" type="button">Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span></button>
 </nav>
 <nav aria-label="Trilhas do curso" class="course-nav" data-course-nav="">
 <a class="cn-home" href="index.html">Início</a>
@@ -235,12 +237,12 @@
 </header>
 <main class="spread"><div class="leaf">
 <article class="reading" id="reading">
-<p class="kicker">Modulo 3-2 · Trilha 3 · INEMA.NCIA</p>
+<p class="kicker">Modulo 3-2 · Trilha 3 · ARCKHÉ AI.NCIA</p>
 <h1 class="module">Rotinas que sustentam</h1>
 <p class="deck">As rotinas que sustentam o jogo longo quando o animo acaba: a primeira hora, as cinco horas e os poderes do sabio.</p>
 <p class="read-meta"><span class="here">Lendo agora</span><span>3 secoes</span><span><a href="t3.html" style="color:inherit">← indice da trilha</a></span></p>
 <section aria-label="O que este modulo cobre" class="aims"><h2>O que este modulo cobre</h2><ul><li>A regra da primeira hora da manha</li><li>As cinco horas semanais</li><li>Os dez poderes do sabio</li></ul></section>
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario do modulo</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span><a href="#topico-1"><span class="t">A regra da primeira hora da manha</span></a></li>
@@ -248,25 +250,25 @@
 <li><span class="n">3</span><a href="#topico-3"><span class="t">Os dez poderes do sabio</span></a><span class="leader"></span></li>
 </ol>
 </nav>
-<section data-inema-module="3-2" data-inema-topic="modulo-3-2#topico-1" data-inema-track="3" id="topico-1">
+<section data-arckhe-module="3-2" data-arckhe-topic="modulo-3-2#topico-1" data-arckhe-track="3" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 3</span><span>·</span><span>1a hora</span>
 </div>
 <h2 class="head"><span class="num">1.</span>A regra da primeira hora da manha</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-t3-p1">A regra e simples: use a <em>primeira hora do dia</em> de
+<p class="lede" data-arckhe-block="m3-t3-p1">A regra e simples: use a <em>primeira hora do dia</em> de
               forma intencional — para aprender, ler e refletir — sem estimulos digitais excessivos.
               Cafe, leitura, pensamento; nada de redes sociais. E a regra atribuida a Jeff Bezos, que reserva esse
               tempo para ler e pensar, nao para checar o celular.<span class="sidenote-ref">5</span> O ponto nao e
               acordar as cinco da manha, e sim proteger a primeira hora, qualquer que seja o horario em que voce
               acorda.</p>
-<p data-inema-block="m3-t3-p2">Por que a primeira hora, e nao qualquer outra? Porque o cerebro recem
+<p data-arckhe-block="m3-t3-p2">Por que a primeira hora, e nao qualquer outra? Porque o cerebro recem
               desperto e quimicamente um terreno fertil para aprender. Ainda sob o efeito do ciclo de sono, ele
               opera com niveis altos de dopamina, noradrenalina e acetilcolina — o que eleva a
               <em>plasticidade sinaptica</em>, a capacidade de formar e fortalecer conexoes. Ler quinze minutos ao
               acordar tende a gerar mais retencao do que ler a noite, depois de um dia inteiro de decisoes.</p>
 <h3 class="sub">Carga cognitiva baixa, memoria que consolida</h3>
-<p data-inema-block="m3-t3-p3">Somam-se dois fatores. Primeiro, a <strong>carga cognitiva baixa</strong>:
+<p data-arckhe-block="m3-t3-p3">Somam-se dois fatores. Primeiro, a <strong>carga cognitiva baixa</strong>:
               de manha o cortex pre-frontal — sede do raciocinio e da decisao — esta descansado, e
               entende um conceito dificil com mais facilidade do que no fim do expediente. Segundo, a
               <strong>consolidacao da memoria</strong>: ela acontece no hipocampo durante o sono e se reforca com
@@ -286,26 +288,26 @@
 </details>
 </div>
 </section>
-<section data-inema-module="3-2" data-inema-topic="modulo-3-2#topico-2" data-inema-track="3" id="topico-2">
+<section data-arckhe-module="3-2" data-arckhe-topic="modulo-3-2#topico-2" data-arckhe-track="3" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 3</span><span>·</span><span>5 horas</span>
 </div>
 <h2 class="head"><span class="num">2.</span>As cinco horas semanais</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-t4-p1">A <em>regra das cinco horas</em> — popularizada por
+<p class="lede" data-arckhe-block="m3-t4-p1">A <em>regra das cinco horas</em> — popularizada por
               Michael Simmons ao observar habitos de Benjamin Franklin, Elon Musk, Oprah Winfrey e Bill Gates
               — significa dedicar, de proposito, ao menos cinco horas por semana ao <strong>aprendizado
               deliberado</strong>. Cerca de uma hora por dia util. Nao e “aprender no caminho” conforme
               os problemas surgem: e reservar tempo para estudar, praticar e refletir com um objetivo
               claro.<span class="sidenote-ref">7</span></p>
-<p data-inema-block="m3-t4-p2">O diferencial nao esta nas horas em si, mas em tres condicoes:
+<p data-arckhe-block="m3-t4-p2">O diferencial nao esta nas horas em si, mas em tres condicoes:
               <strong>constancia</strong> (todos os dias uteis, sem deixar para “quando sobrar tempo”),
               <strong>foco deliberado</strong> (escolher o que aprender e definir metas, em vez de consumir
               conteudo de forma passiva) e <strong>mensuracao</strong> (registrar avancos e pontos de melhoria).
               Espacar o aprendizado ao longo da semana, em vez de acumular tudo de uma vez, contraria a curva do
               esquecimento de Ebbinghaus e fixa mais conteudo.</p>
 <h3 class="sub">O efeito cumulativo e o que assusta</h3>
-<p data-inema-block="m3-t4-p3">Cinco horas por semana parecem pouco — ate voce somar. Sao
+<p data-arckhe-block="m3-t4-p3">Cinco horas por semana parecem pouco — ate voce somar. Sao
               <strong>260 horas por ano</strong>, mais de trinta dias inteiros de estudo. Em tres anos, 780 horas,
               o equivalente a uma pos-graduacao pratica. Em dez anos, 2.600 horas: quase um doutorado em experiencia
               aplicada. E poucos mantem a rotina, justamente porque o urgente devora o importante, o objetivo fica
@@ -330,25 +332,25 @@
 </div>
 </details>
 </section>
-<section data-inema-module="3-2" data-inema-topic="modulo-3-2#topico-3" data-inema-track="3" id="topico-3">
+<section data-arckhe-module="3-2" data-arckhe-topic="modulo-3-2#topico-3" data-arckhe-track="3" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 3</span><span>·</span><span>10 poderes</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Os dez poderes do sabio</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-t5-p1">Reuna dez livros nao ficcionais que se completam e voce
+<p class="lede" data-arckhe-block="m3-t5-p1">Reuna dez livros nao ficcionais que se completam e voce
               tera um “guia de vida condensado”. Cada obra carrega um <em>poder</em> — uma virtude
               pratica — e juntos formam uma base para crescimento, produtividade e bem-estar. A ideia desta
               secao nao e resumir cada livro, e mostrar como esses poderes viram um <strong>sistema</strong> de dia
               a dia.<span class="sidenote-ref">9</span></p>
-<p data-inema-block="m3-t5-p2">Os dez poderes, com a obra-base de cada um: <em>Constancia</em>
+<p data-arckhe-block="m3-t5-p2">Os dez poderes, com a obra-base de cada um: <em>Constancia</em>
               (Atomic Habits), <em>Disciplina</em> (The 5 AM Club), <em>Gratidao</em> (The Gap and the Gain),
               <em>Clareza</em> (Thinking, Fast and Slow), <em>Aprendizado</em> (Limitless), <em>Resiliencia</em>
               (13 Things Mentally Strong People Don’t Do), <em>Principios</em> (The 7 Habits of Highly
               Effective People), <em>Consciencia</em> (Sapiens), <em>Prosperidade</em> (Rich Dad, Poor Dad) e
               <em>Visao</em> (A Brief History of Time).</p>
 <h3 class="sub">De lista de livros a rotina integrada</h3>
-<p data-inema-block="m3-t5-p3">Em pratica, isso vira um dia simples. Comece pequeno: mude
+<p data-arckhe-block="m3-t5-p3">Em pratica, isso vira um dia simples. Comece pequeno: mude
               <strong>1% por dia</strong> e foque em <em>quem voce quer ser</em> — nao “quero ler
               mais”, mas “sou uma pessoa que le todos os dias”. Estruture a primeira hora no
               formato <strong>20/20/20</strong>: vinte minutos de movimento, vinte de reflexao, vinte de
@@ -369,18 +371,18 @@
 </details>
 </div>
 <div class="prose">
-<p data-inema-block="m3-t5-p4">Guarde esta trilha como uma unica frase: <em>a motivacao acende, a
+<p data-arckhe-block="m3-t5-p4">Guarde esta trilha como uma unica frase: <em>a motivacao acende, a
               determinacao mantem, a permissao autoriza — e o habito, repetido na primeira hora e ao longo da
               semana, e o que torna tudo isso inevitavel.</em> Nenhum dos poderes age sozinho; o valor esta em
               roda-los como sistema, um passo minimo de cada vez.</p>
 </div>
 </section>
 <section aria-label="Minha jornada" class="journey">
-<div class="journey-top"><h2><span class="ico">❧</span> Minha jornada</h2><button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button></div>
+<div class="journey-top"><h2><span class="ico">❧</span> Minha jornada</h2><button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button></div>
 <div class="journey-body">
-<div class="jstat"><div class="k">Neste modulo</div><div class="v" data-inema-meter="modulo:3-2"><span data-inema-meter-frac=""><strong>0</strong> de 3</span> <span class="nm">secoes lidas</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">Na trilha 3</div><div class="v" data-inema-meter="trilha:3"><span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">topicos</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">No curso</div><div class="v" data-inema-meter="curso"><span data-inema-meter-frac=""><strong>0</strong> de 27</span> <span class="nm">percorrido</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">Neste modulo</div><div class="v" data-arckhe-meter="modulo:3-2"><span data-arckhe-meter-frac=""><strong>0</strong> de 3</span> <span class="nm">secoes lidas</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">Na trilha 3</div><div class="v" data-arckhe-meter="trilha:3"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">topicos</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">No curso</div><div class="v" data-arckhe-meter="curso"><span data-arckhe-meter-frac=""><strong>0</strong> de 27</span> <span class="nm">percorrido</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
 </div>
 </section>
 <div class="nextup"><div class="txt"><div class="k">Continuar</div><div class="t">Trilha 4 — Habilidades &amp; Talentos do Futuro</div></div><a class="go" href="t4.html">Proximo →</a></div>
@@ -394,7 +396,7 @@
 </ol>
 <a class="rail-modules__index" href="t3.html">Indice da trilha →</a>
 </nav>
-<aside data-inema-rail="modulo-3-2#topico-1"></aside>
+<aside data-arckhe-rail="modulo-3-2#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Plasticidade sinaptica.</b> A capacidade do cerebro de formar e fortalecer conexoes neurais. Ela esta
@@ -407,7 +409,7 @@
           acordar. Aprender cedo e revisitar a ideia ao longo do dia leva o conteudo a memoria de longo prazo.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-3-2#topico-2"></aside>
+<aside data-arckhe-rail="modulo-3-2#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Aprendizado deliberado.</b> Estudar com objetivo claro, metas e plano — oposto de consumir
@@ -419,7 +421,7 @@
           receber feedback e corrigir. Espacar na semana contraria a curva do esquecimento de Ebbinghaus.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-3-2#topico-3"></aside>
+<aside data-arckhe-rail="modulo-3-2#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>20/20/20.</b> A estrutura da primeira hora proposta em <i>The 5 AM Club</i>: vinte minutos de
@@ -434,10 +436,10 @@
         </aside>
 </aside>
 </div></main>
-<footer class="colophon"><span>INEMA.CLUB · Caderno do aluno</span><span class="pg">Modulo 3-2</span><span>Composto em Spectral &amp; Source Serif 4</span></footer>
+<footer class="colophon"><span>ARCKHÉ AI · Caderno do aluno</span><span class="pg">Modulo 3-2</span><span>Composto em Spectral &amp; Source Serif 4</span></footer>
 <script src="./assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === "function") { window.INEMA.init(); }
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === "function") { window.ARCKHÉ AI.init(); }
   </script>
 </body>
 </html>

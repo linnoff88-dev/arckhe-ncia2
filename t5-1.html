@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHÉ AI).
        =================================================================== -->
 <script>
   (function () {
@@ -19,7 +21,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -74,10 +76,10 @@
     }
   })();
   </script>
-<meta content="inema-ncia" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="arckhe-ncia" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
 {
-  "course": "inema-ncia",
+  "course": "arckhe-ncia",
   "tracks": [
     {
       "n": "1",
@@ -178,49 +180,49 @@
   ]
 }
   </script>
-<title>Modulo 5-1 — Persuasao &amp; estoria | INEMA.NCIA</title>
+<title>Modulo 5-1 — Persuasao &amp; estoria | ARCKHÉ AI.NCIA</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <link href="./assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/inemancia2/t5-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/inemancia2/en/t5-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/inemancia2/es/t5-1.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="t5-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/t5-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/t5-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ncia2/t5-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/en/t5-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/es/t5-1.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="t5-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/t5-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/t5-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="https://inema.club" rel="noopener" target="_blank">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:5-1"><span data-inema-meter-frac=""><strong>0</strong> de 2</span></span> lidas</span>
+<a class="wordmark" href="https://arckhe" rel="noopener" target="_blank">ARCKHÉ AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:5-1"><span data-arckhe-meter-frac=""><strong>0</strong> de 2</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
 </div>
 <header class="masthead">
 <nav aria-label="Onde voce esta" class="wayfind">
-<span><a href="index.html" style="text-decoration:none">INEMA.NCIA</a></span><span class="sep">·</span>
+<span><a href="index.html" style="text-decoration:none">ARCKHÉ AI.NCIA</a></span><span class="sep">·</span>
 <span><a href="t5.html" style="text-decoration:none">Trilha <b>5</b></a></span><span class="sep">·</span>
 <span>Modulo <b>5-1</b></span><span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 2</span><span class="sep">·</span>
-<button data-inema-journey-open="" type="button">Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span></button>
+<span data-arckhe-section-counter="">Secao 1 de 2</span><span class="sep">·</span>
+<button data-arckhe-journey-open="" type="button">Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span></button>
 </nav>
 <nav aria-label="Trilhas do curso" class="course-nav" data-course-nav="">
 <a class="cn-home" href="index.html">Início</a>
@@ -235,30 +237,30 @@
 </header>
 <main class="spread"><div class="leaf">
 <article class="reading" id="reading">
-<p class="kicker">Modulo 5-1 · Trilha 5 · INEMA.NCIA</p>
+<p class="kicker">Modulo 5-1 · Trilha 5 · ARCKHÉ AI.NCIA</p>
 <h1 class="module">Persuasao &amp; estoria</h1>
 <p class="deck">O que faz uma mensagem convencer e uma estoria grudar — tecnicas simples e a anatomia do viral.</p>
 <p class="read-meta"><span class="here">Lendo agora</span><span>2 secoes</span><span><a href="t5.html" style="color:inherit">← indice da trilha</a></span></p>
 <section aria-label="O que este modulo cobre" class="aims"><h2>O que este modulo cobre</h2><ul><li>Persuasao: tecnicas simples</li><li>A anatomia da estoria viral (VIRAL ST)</li></ul></section>
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario do modulo</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span><a href="#topico-1"><span class="t">Persuasao: tecnicas simples</span></a></li>
 <li><span class="n">2</span><a href="#topico-2"><span class="t">A anatomia da estoria viral (VIRAL ST)</span></a><span class="leader"></span></li>
 </ol>
 </nav>
-<section data-inema-module="5-1" data-inema-topic="modulo-5-1#topico-1" data-inema-track="5" id="topico-1">
+<section data-arckhe-module="5-1" data-arckhe-topic="modulo-5-1#topico-1" data-arckhe-track="5" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 2</span><span>·</span><span>Persuasao</span>
 </div>
 <h2 class="head"><span class="num">1.</span>Persuasao: tecnicas simples</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m5-t1-p1">Quase toda mensagem que tenta convencer comete o
+<p class="lede dropcap" data-arckhe-block="m5-t1-p1">Quase toda mensagem que tenta convencer comete o
               mesmo erro: fala de quem <span class="sidenote-ref">1</span>escreve. Fala do produto, da empresa, da
               competencia de quem vende. A persuasao de verdade faz o oposto — ela parte do <em>outro</em>.
               As pessoas respondem emocionalmente a mensagens que tocam seus desejos, seus medos e suas crencas;
               quando voce escreve a partir desse lugar, deixa de empurrar e passa a ser ouvido.</p>
-<p data-inema-block="m5-t1-p2">A estrutura mais simples que captura isso cabe em cinco gatilhos.
+<p data-arckhe-block="m5-t1-p2">A estrutura mais simples que captura isso cabe em cinco gatilhos.
               <strong>Incentivar os sonhos</strong> da pessoa — apoiar o que ela ja quer para si
               (“voce nasceu para isso”). <strong>Justificar os fracassos</strong> — aliviar a
               culpa apontando uma causa externa (“voce nao teve as oportunidades certas”).
@@ -267,7 +269,7 @@
               — validar o que ela ja desconfia (“voce estava certo em duvidar disso”). E
               <strong>ajudar a atacar os inimigos</strong> — criar conexao ao assumir um adversario comum.<span class="sidenote-ref">2</span></p>
 <h3 class="sub">O teste que muda tudo: para quem voce esta olhando?</h3>
-<p data-inema-block="m5-t1-p3">Repare que nenhum dos cinco descreve o autor. Todos descrevem o estado
+<p data-arckhe-block="m5-t1-p3">Repare que nenhum dos cinco descreve o autor. Todos descrevem o estado
               interno de quem le. Esse e o ponto: a maioria das mensagens foca em quem fala, mas a persuasao
               verdadeira acontece quando voce foca nas emocoes e necessidades do outro. Depois que voce enxerga a
               estrutura, comeca a reconhece-la em todo tipo de conteudo que funciona — do email de venda ao
@@ -309,18 +311,18 @@ Ao receber a mensagem do usuario:
 </div>
 </details>
 </section>
-<section data-inema-module="5-1" data-inema-topic="modulo-5-1#topico-2" data-inema-track="5" id="topico-2">
+<section data-arckhe-module="5-1" data-arckhe-topic="modulo-5-1#topico-2" data-arckhe-track="5" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 2</span><span>·</span><span>Estoria viral</span>
 </div>
 <h2 class="head"><span class="num">2.</span>A anatomia da estoria viral (VIRAL ST)</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-t2-p1">Uma estoria que gruda nao depende de sorte. Ela percorre,
+<p class="lede" data-arckhe-block="m5-t2-p1">Uma estoria que gruda nao depende de sorte. Ela percorre,
               na ordem, um circuito que o cerebro reconhece — e cada etapa ativa uma regiao diferente. O
               modelo VIRALST organiza esse circuito em quatro batidas: <em>hook</em>, identificacao, conflito e
               fechamento. Cada uma resolve uma pergunta que a anterior abriu, e e essa cadeia que segura a atencao
               ate o fim.</p>
-<p data-inema-block="m5-t2-p2">O <strong>hook</strong> ativa o sistema de alerta — o
+<p data-arckhe-block="m5-t2-p2">O <strong>hook</strong> ativa o sistema de alerta — o
               <span class="dfn"><details class="dfn"><summary>SRAA</summary><span class="body"><b>SRAA</b> e o Sistema Reticular Ativador Ascendente: o filtro do cerebro que detecta novidade e ameaca em meio ao ruido. E ele que decide o que vale a atencao consciente.</span></details></span>
               que detecta novidade no meio do ruido — com uma pergunta provocativa ou uma afirmacao que
               quebra o padrao mental. A <strong>identificacao</strong> aciona os neuronios-espelho: linguagem
@@ -329,7 +331,7 @@ Ao receber a mensagem do usuario:
               que mantem o interesse pela expectativa de resolucao. E o <strong>fechamento</strong> entrega a
               virada: o insight que faz o cerebro liberar dopamina e oxitocina, marcando o conteudo na memoria.<span class="sidenote-ref">3</span></p>
 <h3 class="sub">O ciclo de recompensa, fechado de proposito</h3>
-<p data-inema-block="m5-t2-p3">As quatro batidas nao sao independentes: elas fecham um <em>loop de
+<p data-arckhe-block="m5-t2-p3">As quatro batidas nao sao independentes: elas fecham um <em>loop de
               dopamina</em>. Curiosidade na abertura, empatia na identificacao, tensao no conflito, recompensa
               cognitiva no fim — o mesmo mecanismo que torna series e videos curtos viciantes, aqui usado de
               forma consciente. O ritmo importa tanto quanto o conteudo: seis a dez linhas curtas, frases de poucas
@@ -364,11 +366,11 @@ Ao receber a mensagem do usuario:
 </details>
 </section>
 <section aria-label="Minha jornada" class="journey">
-<div class="journey-top"><h2><span class="ico">❧</span> Minha jornada</h2><button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button></div>
+<div class="journey-top"><h2><span class="ico">❧</span> Minha jornada</h2><button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button></div>
 <div class="journey-body">
-<div class="jstat"><div class="k">Neste modulo</div><div class="v" data-inema-meter="modulo:5-1"><span data-inema-meter-frac=""><strong>0</strong> de 2</span> <span class="nm">secoes lidas</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">Na trilha 5</div><div class="v" data-inema-meter="trilha:5"><span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">topicos</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">No curso</div><div class="v" data-inema-meter="curso"><span data-inema-meter-frac=""><strong>0</strong> de 27</span> <span class="nm">percorrido</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">Neste modulo</div><div class="v" data-arckhe-meter="modulo:5-1"><span data-arckhe-meter-frac=""><strong>0</strong> de 2</span> <span class="nm">secoes lidas</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">Na trilha 5</div><div class="v" data-arckhe-meter="trilha:5"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">topicos</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">No curso</div><div class="v" data-arckhe-meter="curso"><span data-arckhe-meter-frac=""><strong>0</strong> de 27</span> <span class="nm">percorrido</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
 </div>
 </section>
 <div class="nextup"><div class="txt"><div class="k">Continuar</div><div class="t">Modulo 5-2 — Aplicacao</div></div><a class="go" href="t5-2.html">Proximo →</a></div>
@@ -382,7 +384,7 @@ Ao receber a mensagem do usuario:
 </ol>
 <a class="rail-modules__index" href="t5.html">Indice da trilha →</a>
 </nav>
-<aside data-inema-rail="modulo-5-1#topico-1"></aside>
+<aside data-arckhe-rail="modulo-5-1#topico-1"></aside>
 <aside class="sidenote" data-kind="fundo">
 <div class="tag">Indo mais fundo</div>
           A regra-mae da persuasao: a mensagem que convence descreve o <i>estado interno de quem le</i> —
@@ -395,7 +397,7 @@ Ao receber a mensagem do usuario:
           <div class="src-line">breakthroughmarketingsecrets.com · Blair Warren</div>
 </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-5-1#topico-2"></aside>
+<aside data-arckhe-rail="modulo-5-1#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Loop de dopamina.</b> O ciclo curiosidade → empatia → tensao → recompensa que VIRALST
@@ -409,10 +411,10 @@ Ao receber a mensagem do usuario:
 <!-- ---- SECAO 3 ---- -->
 </aside>
 </div></main>
-<footer class="colophon"><span>INEMA.CLUB · Caderno do aluno</span><span class="pg">Modulo 5-1</span><span>Composto em Spectral &amp; Source Serif 4</span></footer>
+<footer class="colophon"><span>ARCKHÉ AI · Caderno do aluno</span><span class="pg">Modulo 5-1</span><span>Composto em Spectral &amp; Source Serif 4</span></footer>
 <script src="./assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === "function") { window.INEMA.init(); }
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === "function") { window.ARCKHÉ AI.init(); }
   </script>
 </body>
 </html>

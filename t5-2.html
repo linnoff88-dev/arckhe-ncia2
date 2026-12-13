@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHÉ AI).
        =================================================================== -->
 <script>
   (function () {
@@ -19,7 +21,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -74,10 +76,10 @@
     }
   })();
   </script>
-<meta content="inema-ncia" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="arckhe-ncia" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
 {
-  "course": "inema-ncia",
+  "course": "arckhe-ncia",
   "tracks": [
     {
       "n": "1",
@@ -178,49 +180,49 @@
   ]
 }
   </script>
-<title>Modulo 5-2 — Aplicacao | INEMA.NCIA</title>
+<title>Modulo 5-2 — Aplicacao | ARCKHÉ AI.NCIA</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <link href="./assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/inemancia2/t5-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/inemancia2/en/t5-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/inemancia2/es/t5-2.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="t5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/t5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/t5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ncia2/t5-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/en/t5-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/es/t5-2.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="t5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/t5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/t5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="https://inema.club" rel="noopener" target="_blank">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:5-2"><span data-inema-meter-frac=""><strong>0</strong> de 3</span></span> lidas</span>
+<a class="wordmark" href="https://arckhe" rel="noopener" target="_blank">ARCKHÉ AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:5-2"><span data-arckhe-meter-frac=""><strong>0</strong> de 3</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
 </div>
 <header class="masthead">
 <nav aria-label="Onde voce esta" class="wayfind">
-<span><a href="index.html" style="text-decoration:none">INEMA.NCIA</a></span><span class="sep">·</span>
+<span><a href="index.html" style="text-decoration:none">ARCKHÉ AI.NCIA</a></span><span class="sep">·</span>
 <span><a href="t5.html" style="text-decoration:none">Trilha <b>5</b></a></span><span class="sep">·</span>
 <span>Modulo <b>5-2</b></span><span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 3</span><span class="sep">·</span>
-<button data-inema-journey-open="" type="button">Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span></button>
+<span data-arckhe-section-counter="">Secao 1 de 3</span><span class="sep">·</span>
+<button data-arckhe-journey-open="" type="button">Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span></button>
 </nav>
 <nav aria-label="Trilhas do curso" class="course-nav" data-course-nav="">
 <a class="cn-home" href="index.html">Início</a>
@@ -235,12 +237,12 @@
 </header>
 <main class="spread"><div class="leaf">
 <article class="reading" id="reading">
-<p class="kicker">Modulo 5-2 · Trilha 5 · INEMA.NCIA</p>
+<p class="kicker">Modulo 5-2 · Trilha 5 · ARCKHÉ AI.NCIA</p>
 <h1 class="module">Aplicacao</h1>
 <p class="deck">Do principio a pratica: o modo VIRALST em vendas, o modelo de gatilhos no digital e um estudo de caso.</p>
 <p class="read-meta"><span class="here">Lendo agora</span><span>3 secoes</span><span><a href="t5.html" style="color:inherit">← indice da trilha</a></span></p>
 <section aria-label="O que este modulo cobre" class="aims"><h2>O que este modulo cobre</h2><ul><li>VIRALST em modo vendas</li><li>FGMD: os dez gatilhos no digital</li><li>Estudo de caso: o projeto NCIAFlux</li></ul></section>
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario do modulo</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span><a href="#topico-1"><span class="t">VIRALST em modo vendas</span></a></li>
@@ -248,25 +250,25 @@
 <li><span class="n">3</span><a href="#topico-3"><span class="t">Estudo de caso: o projeto NCIAFlux</span></a><span class="leader"></span></li>
 </ol>
 </nav>
-<section data-inema-module="5-2" data-inema-topic="modulo-5-2#topico-1" data-inema-track="5" id="topico-1">
+<section data-arckhe-module="5-2" data-arckhe-topic="modulo-5-2#topico-1" data-arckhe-track="5" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 3</span><span>·</span><span>VIRALST vendas</span>
 </div>
 <h2 class="head"><span class="num">1.</span>VIRALST em modo vendas</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-t3-p1">A mesma estrutura de quatro batidas serve para vender
+<p class="lede" data-arckhe-block="m5-t3-p1">A mesma estrutura de quatro batidas serve para vender
               — mas com um ajuste de tonalidade. Em vez de provocar reflexao, o modo vendas provoca
               <em>desejo, urgencia e acao</em>. O hook deixa de ser so curiosidade e vira um gancho de dor ou de
               desejo imediato. A identificacao vira empatia comercial: “isso resolve o meu problema”.
               O conflito mostra o obstaculo e a descoberta da solucao. E o fechamento soma ao insight uma chamada
               a acao.<span class="sidenote-ref">4</span></p>
-<p data-inema-block="m5-t3-p2">Cada ajuste tem uma logica neurocientifica simples: o gancho de dor
+<p data-arckhe-block="m5-t3-p2">Cada ajuste tem uma logica neurocientifica simples: o gancho de dor
               ativa a amigdala (atencao e urgencia); a empatia pratica recruta os neuronios-espelho; o obstaculo
               seguido da solucao dispara dopamina pela busca de recompensa; e o insight com CTA reforca a decisao.
               O segredo e manter a emocao acima da logica — frases curtas, ritmo de fala, sem jargao.</p>
 </div>
 <div class="prose">
-<p data-inema-block="m5-t3-p3">O prompt abaixo operacionaliza essa adaptacao. Ele e o molde que gera
+<p data-arckhe-block="m5-t3-p3">O prompt abaixo operacionaliza essa adaptacao. Ele e o molde que gera
               o roteiro pronto para gravacao, com titulo e variacoes de hook:</p>
 <div class="codeblock"><span class="c">[VIRALST SALES MODE ON]</span>
 
@@ -314,17 +316,17 @@ usando a tecnica VIRALST adaptada para VENDAS, com 4 elementos:
 </details>
 </div>
 </section>
-<section data-inema-module="5-2" data-inema-topic="modulo-5-2#topico-2" data-inema-track="5" id="topico-2">
+<section data-arckhe-module="5-2" data-arckhe-topic="modulo-5-2#topico-2" data-arckhe-track="5" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 3</span><span>·</span><span>Gatilhos (FGMD)</span>
 </div>
 <h2 class="head"><span class="num">2.</span>FGMD: os dez gatilhos no digital</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-t4-p1">As quatro batidas da estoria viral se desdobram, no
+<p class="lede" data-arckhe-block="m5-t4-p1">As quatro batidas da estoria viral se desdobram, no
               digital, num mapa mais fino — o FGMD. A diferenca de organizacao e crucial: os gatilhos aqui
               estao ordenados <em>por funcao no cerebro</em>, nao por jargao de marketing. Cada um responde a uma
               pergunta mental que o espectador faz, em sequencia, do primeiro segundo ate a acao final.</p>
-<p data-inema-block="m5-t4-p2">A ordem e: <strong>atencao</strong> (parar — “o que e
+<p data-arckhe-block="m5-t4-p2">A ordem e: <strong>atencao</strong> (parar — “o que e
               isso?”), <strong>retencao</strong> (segurar — “para onde isso vai?”),
               <strong>compreensao</strong> (clarear — “eu estou entendendo?”),
               <strong>identificacao</strong> (conectar — “isso e sobre mim?”),
@@ -335,7 +337,7 @@ usando a tecnica VIRALST adaptada para VENDAS, com 4 elementos:
               <strong>transformacao</strong> (mostrar caminho — “eu consigo chegar la?”) e,
               so entao, <strong>CTA</strong> (mover — “o que eu faco agora?”).<span class="sidenote-ref">5</span></p>
 <h3 class="sub">O gatilho mais ignorado — e o que sustenta a autoridade</h3>
-<p data-inema-block="m5-t4-p3">A compreensao costuma ser pulada, e e um erro caro: se a pessoa se
+<p data-arckhe-block="m5-t4-p3">A compreensao costuma ser pulada, e e um erro caro: se a pessoa se
               sente burra, ela sai — mesmo interessada. Simplificar, usar metafora, traduzir o jargao,
               oferecer um exemplo concreto — e isso que constroi autoridade real. E note onde o CTA aparece:
               por ultimo, depois de despertar consciencia e mostrar um caminho. Um CTA forte nao pede; ele continua
@@ -371,28 +373,28 @@ TODOS os gatilhos a seguir, respeitando a ordem cognitiva do cerebro:
 <p>Ha tambem uma versao curta de uma linha so, util para um pedido rapido: “crie um conteudo
                 sobre [assunto] aplicando, na ordem, os dez gatilhos, com linguagem humana, sem hype e focado em
                 despertar consciencia”. O modelo de referencia esta publicado em
-                <span style="white-space:nowrap">inematds.github.io/FGMD</span>.</p>
+                <span style="white-space:nowrap">https://linnoff88-dev.github.io/arckhe-ncia2/FGMD</span>.</p>
 </div>
 </details>
 </section>
-<section data-inema-module="5-2" data-inema-topic="modulo-5-2#topico-3" data-inema-track="5" id="topico-3">
+<section data-arckhe-module="5-2" data-arckhe-topic="modulo-5-2#topico-3" data-arckhe-track="5" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 3</span><span>·</span><span>NCIAFlux</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Estudo de caso: o projeto NCIAFlux</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-t5-p1">Toda a persuasao desta trilha precisa de algo para
+<p class="lede" data-arckhe-block="m5-t5-p1">Toda a persuasao desta trilha precisa de algo para
               persuadir <em>a favor</em>. O NCIAFlux serve de caso porque mostra como uma promessa se torna clara
               o bastante para caber numa frase. E um sistema de <em>NeuroFluxo</em> para pessoas com TDAH —
               o nome junta NCIA (de neurociencia) com Flux (estado de fluxo, adaptacao, movimento). O conceito
               explicado ao usuario e simples: o fluxo do cerebro no dia a dia.<span class="sidenote-ref">6</span></p>
-<p data-inema-block="m5-t5-p2">A promessa cabe numa unica linha porque inverte a expectativa: “no
+<p data-arckhe-block="m5-t5-p2">A promessa cabe numa unica linha porque inverte a expectativa: “no
               NCIAFlux, voce nao se adapta ao metodo — o metodo se adapta ao seu NeuroFluxo”. Em vez de
               exigir disciplina, o sistema entende como o cerebro da pessoa funciona, cria um plano possivel e
               ajusta o fluxo conforme a energia e a rotina mudam. E uma promessa que nao soa clinica, nao soa
               produtivista, tem base cientifica — e e facil de explicar em uma frase.</p>
 <h3 class="sub">Tres fases, e um diferencial que e quase todo emocional</h3>
-<p data-inema-block="m5-t5-p3">O produto se organiza em tres fases. A <strong>Descoberta</strong>
+<p data-arckhe-block="m5-t5-p3">O produto se organiza em tres fases. A <strong>Descoberta</strong>
               (cinco a sete minutos) faz perguntas simples e devolve feedback imediato, gerando um perfil inicial
               — e o uso continuo e opcional. O <strong>Plano</strong> nasce desse perfil: uma prioridade por
               dia, poucas tarefas leves, rotinas condicionais. O <strong>Acompanhamento</strong> e gentil —
@@ -422,18 +424,18 @@ TODOS os gatilhos a seguir, respeitando a ordem cognitiva do cerebro:
                 pessoa entende. Essa dupla resolve um dilema comum — nomes descritivos sao claros mas longos;
                 nomes curtos sao memoraveis mas opacos. Usar os dois em camadas da o melhor dos dois.</p>
 <p>O codigo e a evolucao do projeto ficam abertos no repositorio:
-                <a href="https://github.com/inematds/NCIAFlux">github.com/inematds/NCIAFlux</a>. Vale como
+                <a href="https://github.com/linnoff88-dev/NCIAFlux">github.com/linnoff88-dev/NCIAFlux</a>. Vale como
                 exercicio fechar a trilha aqui: pegue o NCIAFlux e escreva, voce mesmo, um roteiro VIRALST modo
                 vendas para ele — usando os cinco gatilhos da Secao 1 e a ordem do FGMD da Secao 4.</p>
 </div>
 </details>
 </section>
 <section aria-label="Minha jornada" class="journey">
-<div class="journey-top"><h2><span class="ico">❧</span> Minha jornada</h2><button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button></div>
+<div class="journey-top"><h2><span class="ico">❧</span> Minha jornada</h2><button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button></div>
 <div class="journey-body">
-<div class="jstat"><div class="k">Neste modulo</div><div class="v" data-inema-meter="modulo:5-2"><span data-inema-meter-frac=""><strong>0</strong> de 3</span> <span class="nm">secoes lidas</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">Na trilha 5</div><div class="v" data-inema-meter="trilha:5"><span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">topicos</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">No curso</div><div class="v" data-inema-meter="curso"><span data-inema-meter-frac=""><strong>0</strong> de 27</span> <span class="nm">percorrido</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">Neste modulo</div><div class="v" data-arckhe-meter="modulo:5-2"><span data-arckhe-meter-frac=""><strong>0</strong> de 3</span> <span class="nm">secoes lidas</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">Na trilha 5</div><div class="v" data-arckhe-meter="trilha:5"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">topicos</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">No curso</div><div class="v" data-arckhe-meter="curso"><span data-arckhe-meter-frac=""><strong>0</strong> de 27</span> <span class="nm">percorrido</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
 </div>
 </section>
 <div class="nextup"><div class="txt"><div class="k">Continuar</div><div class="t">Trilha 6 — Recursos do Canal</div></div><a class="go" href="t6.html">Proximo →</a></div>
@@ -447,7 +449,7 @@ TODOS os gatilhos a seguir, respeitando a ordem cognitiva do cerebro:
 </ol>
 <a class="rail-modules__index" href="t5.html">Indice da trilha →</a>
 </nav>
-<aside data-inema-rail="modulo-5-2#topico-1"></aside>
+<aside data-arckhe-rail="modulo-5-2#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Empatia comercial.</b> A identificacao ajustada para vendas: nao “isso e sobre mim” e sim
@@ -459,7 +461,7 @@ TODOS os gatilhos a seguir, respeitando a ordem cognitiva do cerebro:
           original para uso direto.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-5-2#topico-2"></aside>
+<aside data-arckhe-rail="modulo-5-2#topico-2"></aside>
 <aside class="sidenote" data-kind="fundo">
 <div class="tag">Indo mais fundo</div>
           A frase-sintese do FGMD: <i>conteudo forte nao leva do clique a venda — leva da interrupcao a
@@ -467,11 +469,11 @@ TODOS os gatilhos a seguir, respeitando a ordem cognitiva do cerebro:
         </aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fonte</div>
-          O modelo completo dos dez gatilhos esta publicado em inematds.github.io/FGMD.
-          <div class="src-line">inematds.github.io/FGMD</div>
+          O modelo completo dos dez gatilhos esta publicado em https://linnoff88-dev.github.io/arckhe-ncia2/FGMD.
+          <div class="src-line">https://linnoff88-dev.github.io/arckhe-ncia2/FGMD</div>
 </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-5-2#topico-3"></aside>
+<aside data-arckhe-rail="modulo-5-2#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>NeuroFluxo.</b> O conceito que o NCIAFlux explica ao usuario: o fluxo do cerebro no dia a dia. A
@@ -480,14 +482,14 @@ TODOS os gatilhos a seguir, respeitando a ordem cognitiva do cerebro:
 <aside class="sidenote" data-kind="fonte" style="margin-bottom:0">
 <div class="tag">Fonte</div>
           Codigo e evolucao do projeto NCIAFlux ficam abertos no repositorio.
-          <div class="src-line">github.com/inematds/NCIAFlux</div>
+          <div class="src-line">github.com/linnoff88-dev/NCIAFlux</div>
 </aside>
 </aside>
 </div></main>
-<footer class="colophon"><span>INEMA.CLUB · Caderno do aluno</span><span class="pg">Modulo 5-2</span><span>Composto em Spectral &amp; Source Serif 4</span></footer>
+<footer class="colophon"><span>ARCKHÉ AI · Caderno do aluno</span><span class="pg">Modulo 5-2</span><span>Composto em Spectral &amp; Source Serif 4</span></footer>
 <script src="./assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === "function") { window.INEMA.init(); }
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === "function") { window.ARCKHÉ AI.init(); }
   </script>
 </body>
 </html>

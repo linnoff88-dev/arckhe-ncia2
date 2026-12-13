@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHÉ AI).
        =================================================================== -->
 <script>
   (function () {
@@ -19,7 +21,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -74,10 +76,10 @@
     }
   })();
   </script>
-<meta content="inema-ncia" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="arckhe-ncia" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
 {
-  "course": "inema-ncia",
+  "course": "arckhe-ncia",
   "tracks": [
     {
       "n": "1",
@@ -178,49 +180,49 @@
   ]
 }
   </script>
-<title>Module 1-2 — The economics of distraction | INEMA.NCIA</title>
+<title>Module 1-2 — The economics of distraction | ARCKHÉ AI.NCIA</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <link href="../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/inemancia2/t1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/inemancia2/en/t1-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/inemancia2/es/t1-2.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../t1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="t1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/t1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ncia2/t1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/en/t1-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/es/t1-2.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../t1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="t1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/t1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#reading">Skip to content</a>
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="https://inema.club" rel="noopener" target="_blank">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:1-2"><span data-inema-meter-frac=""><strong>0</strong> of 3</span></span> read</span>
+<a class="wordmark" href="https://arckhe" rel="noopener" target="_blank">ARCKHÉ AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:1-2"><span data-arckhe-meter-frac=""><strong>0</strong> of 3</span></span> read</span>
 <div aria-label="Reading theme" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Role</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Dark</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Role</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Dark</button>
 </div>
 <div aria-label="Reading source" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
 </div>
 <div aria-label="Text size" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Line width" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Narrow</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medium</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Broad</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Narrow</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medium</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Broad</button>
 </div>
 </div>
 </div>
 </div>
 <header class="masthead">
 <nav aria-label="Where you are" class="wayfind">
-<span><a href="index.html" style="text-decoration:none">INEMA.NCIA</a></span><span class="sep">·</span>
+<span><a href="index.html" style="text-decoration:none">ARCKHÉ AI.NCIA</a></span><span class="sep">·</span>
 <span><a href="t1.html" style="text-decoration:none">Learning path <b>1</b></a></span><span class="sep">·</span>
 <span>Module <b>1-2</b></span><span class="sep">·</span>
-<span data-inema-section-counter="">Section 1 of 3</span><span class="sep">·</span>
-<button data-inema-journey-open="" type="button">My journey <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span></button>
+<span data-arckhe-section-counter="">Section 1 of 3</span><span class="sep">·</span>
+<button data-arckhe-journey-open="" type="button">My journey <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span></button>
 </nav>
 <nav aria-label="Course tracks" class="course-nav" data-course-nav="">
 <a class="cn-home" href="index.html">Start</a>
@@ -235,12 +237,12 @@
 </header>
 <main class="spread"><div class="leaf">
 <article class="reading" id="reading">
-<p class="kicker">Module 1-2 · Track 1 · INEMA.NCIA</p>
+<p class="kicker">Module 1-2 · Track 1 · ARCKHÉ AI.NCIA</p>
 <h1 class="module">The economics of distraction</h1>
 <p class="deck">When your environment becomes a trap: the shiny object, the real cost of distraction, and how vulnerable we are to the demands of our time.</p>
 <p class="read-meta"><span class="here">Reading now</span><span>3 sections</span><span><a href="t1.html" style="color:inherit">← learning path index</a></span></p>
 <section aria-label="What this module covers" class="aims"><h2>What this module covers</h2><ul><li>Shiny Object Syndrome (SOS)</li><li>Efficiency x Distraction</li><li>2025: The Main Vulnerability</li></ul></section>
-<nav aria-label="Module summary" class="toc" data-inema-toc="">
+<nav aria-label="Module summary" class="toc" data-arckhe-toc="">
 <p class="toc-head">Module summary</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span><a href="#topico-1"><span class="t">Shiny Object Syndrome (SOS)</span></a></li>
@@ -248,24 +250,24 @@
 <li><span class="n">3</span><a href="#topico-3"><span class="t">2025: The Main Vulnerability</span></a><span class="leader"></span></li>
 </ol>
 </nav>
-<section data-inema-module="1-2" data-inema-topic="modulo-1-2#topico-1" data-inema-track="1" id="topico-1">
+<section data-arckhe-module="1-2" data-arckhe-topic="modulo-1-2#topico-1" data-arckhe-track="1" id="topico-1">
 <div class="section-mark">
 <span class="where">Section 1 of 3</span><span>·</span><span>Shiny object</span>
 </div>
 <h2 class="head"><span class="num">1.</span>Shiny Object Syndrome (SOS)</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-t4-p1">If the previous section was about consumed distraction, this one is
+<p class="lede" data-arckhe-block="m1-t4-p1">If the previous section was about consumed distraction, this one is
               about distraction <em>produced</em>. A <strong>Shiny Object Syndrome</strong> and is the tendency to
               abandon what’s in progress whenever a more
               exciting new idea, tool, or project comes along. Every new thing shines—and focus slips toward it, leaving behind what was already
               close to bearing fruit.<span class="sidenote-ref">4</span></p>
-<p data-inema-block="m1-t4-p2">The cost is concrete. Switching projects before finishing wastes
+<p data-arckhe-block="m1-t4-p2">The cost is concrete. Switching projects before finishing wastes
               resources—time, money, team—without any real return. Abandoning an idea that would have
               worked if completed costs you opportunities. And there’s the invisible cost of the time it takes to <em>ramp-up</em>: every
               beginning requires a period of time to reach efficiency, and those who jump from one thing to another never reap the
               benefits of that learning. Many projects begin; almost none are finished.</p>
 <h3 class="sub">The discipline of filtering ideas</h3>
-<p data-inema-block="m1-t4-p3">The defense isn't about stopping yourself from having ideas—it's about filtering them. It starts with
+<p data-arckhe-block="m1-t4-p3">The defense isn't about stopping yourself from having ideas—it's about filtering them. It starts with
               <strong>clarity of goals</strong>: the clearer the destination, the easier it is to see when a
               new opportunity pulls you in the wrong direction. Then comes the filter question to ask yourself when faced with each temptation: <em>does this
               contribute significantly to my main goal?</em> If it doesn’t solve a real problem
@@ -282,23 +284,23 @@
 </details>
 </div>
 </section>
-<section data-inema-module="1-2" data-inema-topic="modulo-1-2#topico-2" data-inema-track="1" id="topico-2">
+<section data-arckhe-module="1-2" data-arckhe-topic="modulo-1-2#topico-2" data-arckhe-track="1" id="topico-2">
 <div class="section-mark">
 <span class="where">Section 2 of 3</span><span>·</span><span>Efficiency</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Efficiency x Distraction</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-t5-p1">Some people treat focus like a high-performance sport. The
+<p class="lede" data-arckhe-block="m1-t5-p1">Some people treat focus like a high-performance sport. The
               investor Kevin O'Leary, from the show <i>Shark Tank</i>, describes Elon Musk’s approach this way: if
               you’re not saying something valuable, he simply walks away—in the middle of the conversation, without
               apologizing. To O'Leary, Musk and Steve Jobs operated on the same wavelength, where distractions are
               eliminated without mercy.<span class="sidenote-ref">5</span></p>
-<p data-inema-block="m1-t5-p2">The metaphor he uses is simple. <strong>Signal</strong> is the time
+<p data-arckhe-block="m1-t5-p2">The metaphor he uses is simple. <strong>Signal</strong> is the time
               spent making progress toward your goals; <strong>noise</strong> and everything else—distractions, useless meetings,
               small talk. Spending too much time on the latter, O’Leary says, is a failure. Both Jobs
               and Musk are said to have mastered this balance. It’s not personal; it’s a matter of efficiency.</p>
 <h3 class="sub">Signal over noise, in numbers</h3>
-<p data-inema-block="m1-t5-p3">O'Leary, who worked with Jobs at Apple, recalls meetings where he
+<p data-arckhe-block="m1-t5-p3">O'Leary, who worked with Jobs at Apple, recalls meetings where he
               was brutally focused—to the point of immediately rejecting a proposal to spend millions on market
               research, saying that “nobody knows what they want until I tell them.” In O'Leary’s estimation, Jobs was
               about “85% signal, 15% noise”: he still let some distractions through. Musk would be the rare case
@@ -321,30 +323,30 @@
 </div>
 </details>
 </section>
-<section data-inema-module="1-2" data-inema-topic="modulo-1-2#topico-3" data-inema-track="1" id="topico-3">
+<section data-arckhe-module="1-2" data-arckhe-topic="modulo-1-2#topico-3" data-arckhe-track="1" id="topico-3">
 <div class="section-mark">
 <span class="where">Section 3 of 3</span><span>·</span><span>Vulnerability</span>
 </div>
 <h2 class="head"><span class="num">3.</span>2025: The Main Vulnerability</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-t6-p1">Here the learning path comes full circle. In 2025, the argument goes,
+<p class="lede" data-arckhe-block="m1-t6-p1">Here the learning path comes full circle. In 2025, the argument goes,
               the main vulnerability of organizations ceases to be <em>technique</em> and becomes
               <em>human</em>. Even with reinforced firewalls, encryption, and infrastructure, the weakest link
               remains people's behavior—the so-called <strong>human algorithm</strong>.<span class="sidenote-ref">6</span></p>
-<p data-inema-block="m1-t6-p2">The consequence is a shift in focus away from defense. From
+<p data-arckhe-block="m1-t6-p2">The consequence is a shift in focus away from defense. From
               <strong>perimeter</strong> of networks and packages for the <strong>cognitive defense</strong>: monitoring the
               misuse of trust, identifying subtle manipulation in messages — social engineering,
               sophisticated phishing, decision overload. From simple <em>detection</em> for the
               <em>predicting human patterns</em>: anticipating, for example, when someone is experiencing digital fatigue
               and is more likely to click a suspicious link.</p>
 <h3 class="sub">From a network firewall to a firewall in the mind</h3>
-<p data-inema-block="m1-t6-p3">That’s why security stops being just technical and becomes
+<p data-arckhe-block="m1-t6-p3">That’s why security stops being just technical and becomes
               <strong>educational and behavioral</strong> — a kind of <em>digital mindfulness</em>:
               training teams on cognitive biases, persuasion techniques, and disinformation. And silos give way
               to ecosystems that integrate IT, operational technology, and physical security, since everything is
               interconnected. The takeaway is clear: security becomes a matter of
               <strong>cognitive literacy</strong>, where the real firewall is a trained mind.</p>
-<p data-inema-block="m1-t6-p4">Notice how everything fits together. Needs move a person; the SRAA
+<p data-arckhe-block="m1-t6-p4">Notice how everything fits together. Needs move a person; the SRAA
               decides what they perceive; addiction hijacks reward; Shiny Object Syndrome and
               distraction scatter focus. In the end, security itself depends on trained attention.
               Understanding the organ at stake is no academic curiosity — it is the prerequisite for everything
@@ -352,11 +354,11 @@
 </div>
 </section>
 <section aria-label="My journey" class="journey">
-<div class="journey-top"><h2><span class="ico">❧</span> My journey</h2><button class="journey-cta" data-inema-journey-open="" type="button">Open the notebook →</button></div>
+<div class="journey-top"><h2><span class="ico">❧</span> My journey</h2><button class="journey-cta" data-arckhe-journey-open="" type="button">Open the notebook →</button></div>
 <div class="journey-body">
-<div class="jstat"><div class="k">In this module</div><div class="v" data-inema-meter="modulo:1-2"><span data-inema-meter-frac=""><strong>0</strong> of 3</span> <span class="nm">sections read</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">In Track 1</div><div class="v" data-inema-meter="trilha:1"><span data-inema-meter-frac=""><strong>0</strong> of 6</span> <span class="nm">topics</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">In the course</div><div class="v" data-inema-meter="curso"><span data-inema-meter-frac=""><strong>0</strong> of 27</span> <span class="nm">covered</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">In this module</div><div class="v" data-arckhe-meter="modulo:1-2"><span data-arckhe-meter-frac=""><strong>0</strong> of 3</span> <span class="nm">sections read</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">In Track 1</div><div class="v" data-arckhe-meter="trilha:1"><span data-arckhe-meter-frac=""><strong>0</strong> of 6</span> <span class="nm">topics</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">In the course</div><div class="v" data-arckhe-meter="curso"><span data-arckhe-meter-frac=""><strong>0</strong> of 27</span> <span class="nm">covered</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
 </div>
 </section>
 <div class="nextup"><div class="txt"><div class="k">Continue</div><div class="t">Learning path 2 — Perception &amp; Self-Knowledge</div></div><a class="go" href="t2.html">Next →</a></div>
@@ -370,7 +372,7 @@
 </ol>
 <a class="rail-modules__index" href="t1.html">Learning path index →</a>
 </nav>
-<aside data-inema-rail="modulo-1-2#topico-1"></aside>
+<aside data-arckhe-rail="modulo-1-2#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Ramp-up.</b> The time it takes to become efficient at something new. Anyone who jumps from project to project
@@ -382,7 +384,7 @@
           main goal?</i> Only start something new when you've finished what was already in progress.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-1-2#topico-2"></aside>
+<aside data-arckhe-rail="modulo-1-2#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Signal vs. noise.</b> Signal is the time that moves a goal forward; noise is everything else. Kevin O'Leary's metaphor for describing Jobs's and Musk's focus.
@@ -393,7 +395,7 @@
           ("85%", "100% signal") are figures of speech, not measurements—keep the principle, not the rudeness.
         </aside>
 <!-- ---- SECAO 6 ---- -->
-<aside data-inema-rail="modulo-1-2#topico-3"></aside>
+<aside data-arckhe-rail="modulo-1-2#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Human algorithm.</b> People's behavior as the weakest link in security — a target for
@@ -406,10 +408,10 @@
         </aside>
 </aside>
 </div></main>
-<footer class="colophon"><span>INEMA.CLUB · Student Workbook</span><span class="pg">Module 1-2</span><span>Set in Spectral &amp; Source Serif 4</span></footer>
+<footer class="colophon"><span>ARCKHÉ AI · Student Workbook</span><span class="pg">Module 1-2</span><span>Set in Spectral &amp; Source Serif 4</span></footer>
 <script src="../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === "function") { window.INEMA.init(); }
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === "function") { window.ARCKHÉ AI.init(); }
   </script>
 </body>
 </html>

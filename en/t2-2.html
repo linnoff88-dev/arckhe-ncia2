@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHÉ AI).
        =================================================================== -->
 <script>
   (function () {
@@ -19,7 +21,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -74,10 +76,10 @@
     }
   })();
   </script>
-<meta content="inema-ncia" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="arckhe-ncia" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
 {
-  "course": "inema-ncia",
+  "course": "arckhe-ncia",
   "tracks": [
     {
       "n": "1",
@@ -178,49 +180,49 @@
   ]
 }
   </script>
-<title>Module 2-2 — How we learn | INEMA.NCIA</title>
+<title>Module 2-2 — How we learn | ARCKHÉ AI.NCIA</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <link href="../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/inemancia2/t2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/inemancia2/en/t2-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/inemancia2/es/t2-2.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../t2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="t2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/t2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ncia2/t2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/en/t2-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ncia2/es/t2-2.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../t2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="t2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/t2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#reading">Skip to content</a>
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="https://inema.club" rel="noopener" target="_blank">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:2-2"><span data-inema-meter-frac=""><strong>0</strong> of 2</span></span> read</span>
+<a class="wordmark" href="https://arckhe" rel="noopener" target="_blank">ARCKHÉ AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:2-2"><span data-arckhe-meter-frac=""><strong>0</strong> of 2</span></span> read</span>
 <div aria-label="Reading theme" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Role</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Dark</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Role</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Dark</button>
 </div>
 <div aria-label="Reading source" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible" type="button">Aa↹</button>
 </div>
 <div aria-label="Text size" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Line width" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Narrow</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medium</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Broad</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Narrow</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medium</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Broad</button>
 </div>
 </div>
 </div>
 </div>
 <header class="masthead">
 <nav aria-label="Where you are" class="wayfind">
-<span><a href="index.html" style="text-decoration:none">INEMA.NCIA</a></span><span class="sep">·</span>
+<span><a href="index.html" style="text-decoration:none">ARCKHÉ AI.NCIA</a></span><span class="sep">·</span>
 <span><a href="t2.html" style="text-decoration:none">Learning path <b>2</b></a></span><span class="sep">·</span>
 <span>Module <b>2-2</b></span><span class="sep">·</span>
-<span data-inema-section-counter="">Section 1 of 2</span><span class="sep">·</span>
-<button data-inema-journey-open="" type="button">My journey <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span></button>
+<span data-arckhe-section-counter="">Section 1 of 2</span><span class="sep">·</span>
+<button data-arckhe-journey-open="" type="button">My journey <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span></button>
 </nav>
 <nav aria-label="Course tracks" class="course-nav" data-course-nav="">
 <a class="cn-home" href="index.html">Start</a>
@@ -235,36 +237,36 @@
 </header>
 <main class="spread"><div class="leaf">
 <article class="reading" id="reading">
-<p class="kicker">Module 2-2 · Track 2 · INEMA.NCIA</p>
+<p class="kicker">Module 2-2 · Track 2 · ARCKHÉ AI.NCIA</p>
 <h1 class="module">How we learn</h1>
 <p class="deck">Why learning sticks for some people and slips away for others — theories and models for understanding each person.</p>
 <p class="read-meta"><span class="here">Reading now</span><span>2 sections</span><span><a href="t2.html" style="color:inherit">← learning path index</a></span></p>
 <section aria-label="What this module covers" class="aims"><h2>What this module covers</h2><ul><li>How learning sticks</li><li>Models for understanding each person</li></ul></section>
-<nav aria-label="Module summary" class="toc" data-inema-toc="">
+<nav aria-label="Module summary" class="toc" data-arckhe-toc="">
 <p class="toc-head">Module summary</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span><a href="#topico-1"><span class="t">How learning sticks</span></a></li>
 <li><span class="n">2</span><a href="#topico-2"><span class="t">Models for understanding each person</span></a><span class="leader"></span></li>
 </ol>
 </nav>
-<section data-inema-module="2-2" data-inema-topic="modulo-2-2#topico-1" data-inema-track="2" id="topico-1">
+<section data-arckhe-module="2-2" data-arckhe-topic="modulo-2-2#topico-1" data-arckhe-track="2" id="topico-1">
 <div class="section-mark">
 <span class="where">Section 1 of 2</span><span>·</span><span>Learning</span>
 </div>
 <h2 class="head"><span class="num">1.</span>How learning sticks</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-t4-p1">How you learn determines how much you retain. Two
+<p class="lede" data-arckhe-block="m2-t4-p1">How you learn determines how much you retain. Two
               educators put this idea on the map. In 1946, <strong>Edgar Dale</strong> proposed <em>Cone of
               Experience</em>: from the most abstract (reading, listening) to the most concrete (practicing, teaching others). Dale
               doesn't assign percentages — his view is qualitative — but argues that the more
               concrete and active the experience, the deeper the learning.<span class="sidenote-ref">6</span></p>
-<p data-inema-block="m2-t4-p2"><strong>William Glasser</strong> made this intuition quantifiable with
+<p data-arckhe-block="m2-t4-p2"><strong>William Glasser</strong> made this intuition quantifiable with
               the <em>Retention Pyramid</em>. It estimates how much is retained in each mode: <strong>read</strong> 10%,
               <strong>listen</strong> 20%, <strong>see</strong> 30%, <strong>watch and listen</strong> 50%,
               <strong>discuss in a group</strong> 70%, <strong>practice</strong> 80% e <strong>teach others</strong> 95%. Passive activities lead to little retention; active activities lead to a lot. People who learn a
               concept and then teach it retain about 95%—compared with just 10% for those who only read.</p>
 <h3 class="sub">Climbing the pyramid with an assistant</h3>
-<p data-inema-block="m2-t4-p3">The pyramid becomes a practical guide when you use an assistant like
+<p data-arckhe-block="m2-t4-p3">The pyramid becomes a practical guide when you use an assistant like
               ChatGPT to move each level up. Ask <em>summaries</em> of what you're about to read; turn text into
               <em>dialogue</em> to listen; ask <em>visual explanations</em> and interactive questions about what
               you’ve just seen. Take it further: ask it to <em>question</em> your ideas in a debate, generate
@@ -330,20 +332,20 @@
 </details>
 </div>
 </section>
-<section data-inema-module="2-2" data-inema-topic="modulo-2-2#topico-2" data-inema-track="2" id="topico-2">
+<section data-arckhe-module="2-2" data-arckhe-topic="modulo-2-2#topico-2" data-arckhe-track="2" id="topico-2">
 <div class="section-mark">
 <span class="where">Section 2 of 2</span><span>·</span><span>Personalization</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Models for understanding each person</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-t5-p1">If perception shapes value (Section 2), then speaking to
+<p class="lede" data-arckhe-block="m2-t5-p1">If perception shapes value (Section 2), then speaking to
               someone in their language changes how they listen. Three personality models help you do that: the
               <strong>Enneagram</strong>, o <strong>MBTI</strong> e o <strong>DISC</strong>. They offer
               different yet complementary perspectives on desires, values, and decision-making styles—and in practice,
               they help adapt a message to what each person truly values without changing
               what is being said.<span class="sidenote-ref">7</span></p>
 <h3 class="sub">Enneagram: nine motivations</h3>
-<p data-inema-block="m2-t5-p2">The Enneagram describes nine types, each with a central motivation
+<p data-arckhe-block="m2-t5-p2">The Enneagram describes nine types, each with a central motivation
               — an underlying fear and desire. Popularized by Oscar Ichazo and Claudio Naranjo, it ranges from the
               <em>Perfectionist</em> (type 1, seeks order and justice) to <em>Peacemaker</em> (type 9, seeks
               harmony), through <em>Helper</em> (2), o <em>Competitive</em> (3, seeks recognition),
@@ -352,7 +354,7 @@
               control). Speaking to a type 3 means promising recognition and achievement; speaking to a type 6 means offering security
               and ongoing support.</p>
 <h3 class="sub">MBTI: sixteen ways of processing the world</h3>
-<p data-inema-block="m2-t5-p3">Based on Carl Jung’s theories of psychological types and developed
+<p data-arckhe-block="m2-t5-p3">Based on Carl Jung’s theories of psychological types and developed
               by Katharine Briggs and Isabel Briggs Myers, the MBTI combines four dimensions —
               Extraversion/Introversion, Intuition/Sensing, Thinking/Feeling, and Judging/Perceiving — into
               sixteen types. Each prefers to take in and process information in a certain way: the INFP (Idealist) responds
@@ -360,7 +362,7 @@
               ideas that break with convention. The same home decor store might describe a product in terms of
               sustainability to one person and functionality to another.</p>
 <h3 class="sub">DISC: Four Behavioral Styles</h3>
-<p data-inema-block="m2-t5-p4">Proposed by psychologist William Marston in <em>Emotions of Normal
+<p data-arckhe-block="m2-t5-p4">Proposed by psychologist William Marston in <em>Emotions of Normal
               People</em> (1928), DISC categorizes behavior into four styles. The <strong>Dominant</strong>
               wants quick results and speaks directly; the <strong>Influential</strong> values social interaction and
               enthusiasm; the <strong>Stable</strong> seeks safety, harmony, and ongoing support; the
@@ -402,11 +404,11 @@ experiences (“new adventures await you”). 8 <em>Challenging</em> —
 </details>
 </section>
 <section aria-label="My journey" class="journey">
-<div class="journey-top"><h2><span class="ico">❧</span> My journey</h2><button class="journey-cta" data-inema-journey-open="" type="button">Open the notebook →</button></div>
+<div class="journey-top"><h2><span class="ico">❧</span> My journey</h2><button class="journey-cta" data-arckhe-journey-open="" type="button">Open the notebook →</button></div>
 <div class="journey-body">
-<div class="jstat"><div class="k">In this module</div><div class="v" data-inema-meter="modulo:2-2"><span data-inema-meter-frac=""><strong>0</strong> of 2</span> <span class="nm">sections read</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">In Track 2</div><div class="v" data-inema-meter="trilha:2"><span data-inema-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">topics</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
-<div class="jstat"><div class="k">In the course</div><div class="v" data-inema-meter="curso"><span data-inema-meter-frac=""><strong>0</strong> of 27</span> <span class="nm">covered</span><div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">In this module</div><div class="v" data-arckhe-meter="modulo:2-2"><span data-arckhe-meter-frac=""><strong>0</strong> of 2</span> <span class="nm">sections read</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">In Track 2</div><div class="v" data-arckhe-meter="trilha:2"><span data-arckhe-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">topics</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
+<div class="jstat"><div class="k">In the course</div><div class="v" data-arckhe-meter="curso"><span data-arckhe-meter-frac=""><strong>0</strong> of 27</span> <span class="nm">covered</span><div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div></div></div>
 </div>
 </section>
 <div class="nextup"><div class="txt"><div class="k">Continue</div><div class="t">Track 3 — Habits, Motivation &amp; Determination</div></div><a class="go" href="t3.html">Next →</a></div>
@@ -420,7 +422,7 @@ experiences (“new adventures await you”). 8 <em>Challenging</em> —
 </ol>
 <a class="rail-modules__index" href="t2.html">Learning path index →</a>
 </nav>
-<aside data-inema-rail="modulo-2-2#topico-1"></aside>
+<aside data-arckhe-rail="modulo-2-2#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Glasser’s Pyramid.</b> A model that estimates retention by study method: reading 10%, listening 20%, watching 30%,
@@ -432,7 +434,7 @@ experiences (“new adventures await you”). 8 <em>Challenging</em> —
           Both agree: active experience is retained better than passive reception.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-2-2#topico-2"></aside>
+<aside data-arckhe-rail="modulo-2-2#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Enneagram, MBTI, DISC.</b> Three types: the Enneagram maps <i>motivations</i> (9 types); MBTI,
@@ -445,10 +447,10 @@ experiences (“new adventures await you”). 8 <em>Challenging</em> —
         </aside>
 </aside>
 </div></main>
-<footer class="colophon"><span>INEMA.CLUB · Student Workbook</span><span class="pg">Module 2-2</span><span>Set in Spectral &amp; Source Serif 4</span></footer>
+<footer class="colophon"><span>ARCKHÉ AI · Student Workbook</span><span class="pg">Module 2-2</span><span>Set in Spectral &amp; Source Serif 4</span></footer>
 <script src="../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === "function") { window.INEMA.init(); }
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === "function") { window.ARCKHÉ AI.init(); }
   </script>
 </body>
 </html>
