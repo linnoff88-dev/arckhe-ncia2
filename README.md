@@ -1,8 +1,10 @@
 # ARCKHÉ AI.NCIA — versão canônica v3 (comparação)
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ncia2/)
+
 
 Segunda versão do curso **ARCKHÉ AI.NCIA**, construída para bater **ao pé da letra** com a
 skill `formato-curso-v3` na sua forma atual — feita para **comparar** com a versão de
-referência em [linnoff88-dev/inemancia](https://github.com/linnoff88-dev/inemancia).
+referência em [linnoff88-dev/inemancia](https://github.com/linnoff88-dev/arckhe-ncia).
 
 Mesma estrutura de 3 níveis (Curso → Trilha-índice → Módulo) e mesmo conteúdo (27
 seções em 10 módulos), com os requisitos novos da skill aplicados:
