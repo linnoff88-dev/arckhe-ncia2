@@ -1,5 +1,5 @@
 # ARCKHÉ AI.NCIA — versão canônica v3 (comparação)
-[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ncia2/)
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ncia2/guia/)
 
 
 Segunda versão do curso **ARCKHÉ AI.NCIA**, construída para bater **ao pé da letra** com a
